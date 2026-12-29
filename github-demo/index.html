@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1000">
+  <meta name="robots" content="noindex, nofollow">
+  <title>מעקב התביעה שלי | אסרף סיני</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=hours-center">
+</head>
+<body>
+  <div class="demo-banner" role="note">גרסת הדגמה - אין להזין פרטים אמיתיים</div>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <img src="logo-mark.png" alt="">
+        </div>
+        <div class="brand-text">
+          <p class="brand-en">ASRAF SINAI | LAW OFFICE</p>
+          <p class="brand-he">אסרף סיני | משרד עורכי דין</p>
+        </div>
+      </div>
+      <button id="logout-button" class="logout-button hidden" type="button">יציאה</button>
+      <div class="gold-wave" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <section id="login-view" class="view">
+        <h1>מעקב התביעה שלי</h1>
+        <p class="subtitle">היכנסו עם תעודת זהות ומספר נייד לקבלת קוד ב-SMS.</p>
+
+        <form id="login-form" class="card form-card" novalidate>
+          <label>
+            תעודת זהות
+            <input id="id-input" inputmode="numeric" maxlength="9" autocomplete="username" placeholder="9 ספרות">
+          </label>
+          <label>
+            מספר נייד
+            <input id="phone-input" inputmode="tel" maxlength="12" autocomplete="tel" placeholder="050-0000000">
+          </label>
+          <button type="submit">שלחו לי קוד</button>
+          <p id="login-error" class="error hidden"></p>
+        </form>
+
+        <aside class="demo-box">
+          <strong>נתוני הדגמה בלבד</strong>
+          <p>תיק אחד: ת.ז. 123456782 | נייד 0501111111</p>
+          <p>כל הסטטוסים: ת.ז. 222222226 | נייד 0502222222</p>
+          <p>תיק סגור: ת.ז. 111111118 | נייד 0503333333</p>
+        </aside>
+      </section>
+
+      <section id="verify-view" class="view hidden">
+        <h1>אימות קוד</h1>
+        <p class="subtitle">הזינו את הקוד בן 6 הספרות שנשלח אליכם.</p>
+
+        <form id="verify-form" class="card form-card" novalidate>
+          <label>
+            קוד אימות
+            <input id="code-input" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="6 ספרות">
+          </label>
+          <button type="submit">כניסה</button>
+          <button id="resend-button" class="secondary-button" type="button">שלח שוב</button>
+          <button id="back-button" class="link-button" type="button">חזרה</button>
+          <p id="demo-code" class="demo-code hidden"></p>
+          <p id="verify-error" class="error hidden"></p>
+          <p id="resend-message" class="success hidden"></p>
+        </form>
+      </section>
+
+      <section id="cases-view" class="view hidden">
+        <h1>התיקים שלי</h1>
+        <p class="subtitle">בחרו תיק כדי לצפות בסטטוס העדכני.</p>
+        <div id="cases-list" class="cases-list"></div>
+      </section>
+
+      <section id="status-view" class="view hidden">
+        <h1>סטטוס התיק</h1>
+        <p class="subtitle">כאן תוכלו להתעדכן במצב התיק שלכם בכל שעה</p>
+
+        <section class="card status-card">
+          <div class="status-row">
+            <p>מספר תיק</p>
+            <strong id="case-number"></strong>
+          </div>
+          <div class="status-row">
+            <p>סטטוס</p>
+            <div class="status-copy">
+              <strong id="status-text"></strong>
+              <p id="status-note" class="status-note hidden"></p>
+            </div>
+          </div>
+          <div class="status-row">
+            <p>תאריך עדכון</p>
+            <strong id="updated-at"></strong>
+          </div>
+        </section>
+
+        <button id="back-to-cases" class="secondary-button hidden" type="button">חזרה לרשימת התיקים</button>
+      </section>
+    </main>
+
+    <aside id="office-contact" class="card contact-card">
+      <strong>פרטי קשר של המשרד</strong>
+      <p id="office-name">אסרף סיני | משרד עורכי דין</p>
+      <p class="contact-address-line">
+        <span class="address-mark" title="כתובת המשרד">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/>
+          </svg>
+          כתובת
+        </span>
+        <span id="office-address">שלמה המלך 4, לוד</span>
+      </p>
+      <div class="contact-hours">
+        <p class="contact-hours-line">
+          <span class="hours-mark" title="שעות פעילות המשרד">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.4 3.2 1.9-.8 1.3L11 13V6h2z"/>
+            </svg>
+            שעות פעילות המשרד
+          </span>
+          <span id="office-hours" class="hours-value"><span class="hours-days">ימים א׳–ה׳</span><span class="hours-range" dir="ltr">9:00–17:00</span></span>
+        </p>
+        <p class="contact-hours-line">
+          <span class="hours-mark" title="שעות מענה טלפוני">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z"/>
+            </svg>
+            שעות מענה טלפוני
+          </span>
+          <span id="phone-hours" class="hours-value"><span class="hours-days">ימים א׳–ה׳</span><span class="hours-range" dir="ltr">13:00–17:00</span></span>
+        </p>
+      </div>
+      <p class="contact-phone-line">
+        <span id="office-phone-text">072-2498845</span>
+        <span class="whatsapp-mark" title="זמין גם בוואטסאפ">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12.04 2C6.5 2 2 6.37 2 11.76c0 1.72.46 3.4 1.34 4.88L2 22l5.52-1.44a10.2 10.2 0 0 0 4.52 1.08h.01c5.54 0 10.04-4.37 10.04-9.76C22.09 6.37 17.58 2 12.04 2zm5.84 13.98c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.42-.14-.95-.31-1.64-.6-2.89-1.25-4.77-4.16-4.92-4.35-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.32.02.51-.1.2-.14.32-.28.49-.14.17-.3.38-.42.51-.14.14-.28.29-.12.56.16.28.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.24.08 1.55.73 1.82.86.26.14.44.2.5.31.07.11.07.64-.17 1.32z"/>
+          </svg>
+          וואטסאפ
+        </span>
+      </p>
+      <div class="contact-actions">
+        <a id="office-phone" class="contact-action call-action" href="tel:0722498845">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8z"/>
+          </svg>
+          חיוג
+        </a>
+        <a id="office-whatsapp" class="contact-action whatsapp-action" href="https://wa.me/972722498845" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12.04 2C6.5 2 2 6.37 2 11.76c0 1.72.46 3.4 1.34 4.88L2 22l5.52-1.44a10.2 10.2 0 0 0 4.52 1.08h.01c5.54 0 10.04-4.37 10.04-9.76C22.09 6.37 17.58 2 12.04 2zm5.84 13.98c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.42-.14-.95-.31-1.64-.6-2.89-1.25-4.77-4.16-4.92-4.35-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.32.02.51-.1.2-.14.32-.28.49-.14.17-.3.38-.42.51-.14.14-.28.29-.12.56.16.28.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.24.08 1.55.73 1.82.86.26.14.44.2.5.31.07.11.07.64-.17 1.32z"/>
+          </svg>
+          שליחת הודעה
+        </a>
+      </div>
+    </aside>
+
+    <footer>
+      <p>הדמיה להמחשת המערכת בלבד</p>
+      <p>האתר נבנה על ידי דוד חייא</p>
+      <p class="footer-rights">© כל הזכויות שמורות</p>
+    </footer>
+  </div>
+
+  <script src="demo-api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

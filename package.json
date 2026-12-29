@@ -1,0 +1,14 @@
+{
+  "name": "asraf-sinai-claim-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "מעקב התביעה שלי - משרד עורכי דין אסרף סיני",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
